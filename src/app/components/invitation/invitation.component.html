@@ -1,0 +1,11 @@
+
+<div class="question-container">
+  <div class="header-love">
+    <img [src]="questions[currentQuestionIndex].gif" alt="Question GIF" class="gif" />
+    <h2>{{ questions[currentQuestionIndex].titre }}</h2>
+  </div>
+  <div class="btn-love">
+    <button (click)="answerYes()" class="yesBtn">Yes</button>
+    <button (click)="answerNo()" class="noBtn">Nahh</button>
+  </div>
+  </div>
